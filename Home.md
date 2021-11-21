@@ -17,12 +17,12 @@ This SOC seems to be used in Denon SCx DJ products, and on the Gigboard by Headr
 /sys/module/drm/parameters/debug
 
 debug:Enable debug output, where each bit enables a debug category.
-> Bit 0 (0x01) will enable CORE messages (drm core code)
-> Bit 1 (0x02) will enable DRIVER messages (drm controller code)
-> Bit 2 (0x04) will enable KMS messages (modesetting code)
-> Bit 3 (0x08) will enable PRIME messages (prime code)
-> Bit 4 (0x10) will enable ATOMIC messages (atomic code)
-> Bit 5 (0x20) will enable VBL messages (vblank code) (int)
+1. > Bit 0 (0x01) will enable CORE messages (drm core code)
+1. > Bit 1 (0x02) will enable DRIVER messages (drm controller code)
+1. > Bit 2 (0x04) will enable KMS messages (modesetting code)
+1. > Bit 3 (0x08) will enable PRIME messages (prime code)
+1. > Bit 4 (0x10) will enable ATOMIC messages (atomic code)
+1. > Bit 5 (0x20) will enable VBL messages (vblank code) (int)
 
 echo 0x0c > /sys/module/drm/parameters/debug
 
