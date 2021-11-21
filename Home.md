@@ -29,8 +29,9 @@ wget -c http://cdimage.ubuntu.com/ubuntu-base/releases/16.04.1/release/ubuntu-ba
 
 
 
+# DTS / DTB Manipulation 
 
-
+https://forum.radxa.com/t/otg-on-rock-pi-e/4544
 
 
 
