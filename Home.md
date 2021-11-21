@@ -30,6 +30,7 @@ wget -c http://cdimage.ubuntu.com/ubuntu-base/releases/16.04.1/release/ubuntu-ba
 # USB Gadget ( eg : midi gadget )
 
 https://hackaday.io/project/19471-hackpi/details
+
 https://developer.toradex.com/knowledge-base/usb-device-mode-linux
 
 
