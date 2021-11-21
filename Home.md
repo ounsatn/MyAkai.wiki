@@ -16,15 +16,15 @@ From this link [Create Boostrap/Chroot](https://wiki.t-firefly.com/ROC-RK3328-CC
 
 wget -c http://cdimage.ubuntu.com/ubuntu-base/releases/16.04.1/release/ubuntu-base-16.04.1-base-arm64.tar.gz
 
-fallocate -l 1000M rootfs.img    #Increase Size for a bigger Image 
+> fallocate -l 1000M rootfs.img    #Increase Size for a bigger Image 
 
-sudo mkfs.ext4 -F -L ROOTFS rootfs.img
-mkdir mnt
-sudo mount rootfs.img mnt  #on the akf can be /media/yourSD/
-eg : mount /media/12345/rootfs.img  /media/12345/my_mount_point
+> sudo mkfs.ext4 -F -L ROOTFS rootfs.img
+> mkdir mnt
+> sudo mount rootfs.img mnt  #on the akf can be /media/yourSD/
+> eg : mount /media/12345/rootfs.img  /media/12345/my_mount_point
 
-untar the distro image into your file.fs (rootfs.img upper) 
-sudo tar -xzvf ubuntu-base-16.04.1-base-arm64.tar.gz /media/12345/my_mount_point
+> untar the distro image into your file.fs (rootfs.img upper) 
+> sudo tar -xzvf ubuntu-base-16.04.1-base-arm64.tar.gz /media/12345/my_mount_point
 
 
 
