@@ -33,6 +33,8 @@ https://hackaday.io/project/19471-hackpi/details
 
 https://developer.toradex.com/knowledge-base/usb-device-mode-linux
 
+https://usermanual.wiki/Document/RockchipDeveloperGuideLinux44USBGadgetUACCN.1940954219/help
+
 
 # OTG port 
 https://www.programmerall.com/article/7026335194/
