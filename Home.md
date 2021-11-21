@@ -26,3 +26,6 @@ debug:Enable debug output, where each bit enables a debug category.
 
 echo 0x0c > /sys/module/drm/parameters/debug
 
+Doc on KMS / DRM : 
+[DRM/KMS](http://wiki.100ask.org/DRM_KMS_overview#Show_display_overall_status)
+
