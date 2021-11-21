@@ -27,6 +27,10 @@ wget -c http://cdimage.ubuntu.com/ubuntu-base/releases/16.04.1/release/ubuntu-ba
 > sudo tar -xzvf ubuntu-base-16.04.1-base-arm64.tar.gz /media/12345/my_mount_point
 
 
+# USB Gadget ( eg : midi gadget )
+
+https://hackaday.io/project/19471-hackpi/details
+
 
 
 # DTS / DTB Manipulation 
