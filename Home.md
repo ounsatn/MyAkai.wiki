@@ -106,5 +106,13 @@ when rebinding audio interface you have to rebind codec.
 
 
 
+> USB devices : /sys/bus/platform/drivers/rk3x-i2c 
+
+> ff140000.i2c :
+usb 2-1: USB disconnect, device number 2
+usb 2-1.5: USB disconnect, device number 3
+
+
+
 
 
