@@ -96,8 +96,8 @@ Then do dmesg, and you'll have more info than usual
 when rebinding audio interface you have to rebind codec. 
 
 
-* to rebind codec goto : /sys/bus/platform/drivers/jp07-codec
-* sameway do ( echo sound-codec > unbind // echo sound-codec > bind ) 
+> to rebind codec goto : /sys/bus/platform/drivers/jp07-codec
+> sameway do ( echo sound-codec > unbind // echo sound-codec > bind ) 
 
 
 
