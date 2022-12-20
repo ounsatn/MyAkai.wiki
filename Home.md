@@ -91,12 +91,9 @@ Then do dmesg, and you'll have more info than usual
 # Akai Drivers 
 
 * I2S : /sys/bus/platform/drivers/rockchip-i2s/ff890000.i2s
+* If you unbind it ( echo ff890000.i2s > unbind ) you lose audio interface
 
-`Unbind it and you lose your audio interface `
 
-`root@force:/sys/bus/platform/drivers/rockchip-i2s# `
-`aplay -l`
-`**** List of PLAYBACK Hardware Devices ****`
 
 
 
