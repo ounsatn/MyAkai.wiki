@@ -90,14 +90,14 @@ Then do dmesg, and you'll have more info than usual
 
 # Akai Drivers 
 
-* I2S : /sys/bus/platform/drivers/rockchip-i2s/ff890000.i2s
+> I2S : /sys/bus/platform/drivers/rockchip-i2s/ff890000.i2s
 * To unbind it ( echo ff890000.i2s > unbind ) : Audio interface disabled. 
 * To rebind it ( echo ff890000.i2s > bind ) : Audio interface enable 
 when rebinding audio interface you have to rebind codec. 
 
 
 > to rebind codec goto : /sys/bus/platform/drivers/jp07-codec
-> sameway do ( echo sound-codec > unbind // echo sound-codec > bind ) 
+* sameway do ( echo sound-codec > unbind // echo sound-codec > bind ) 
 
 
 
