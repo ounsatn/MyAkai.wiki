@@ -69,21 +69,21 @@ Doc on KMS / DRM :
 Open file /sys/kernel/debug/dynamic_debug/control, and look what you can echo.
 As an example we can do this : 
 
-echo "file *inmusic* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *soc-pcm* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *bus* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *dapm* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *dai* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *codec* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *clock* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *midi* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *snd* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *dma* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *tas* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *card* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *mixer* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *i2c* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *i2s* +p" > /sys/kernel/debug/dynamic_debug/control
-echo "file *midi* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *inmusic* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *soc-pcm* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *bus* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *dapm* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *dai* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *codec* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *clock* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *midi* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *snd* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *dma* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *tas* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *card* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *mixer* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *i2c* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *i2s* +p" > /sys/kernel/debug/dynamic_debug/control
+* echo "file *midi* +p" > /sys/kernel/debug/dynamic_debug/control
  
 
