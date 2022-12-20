@@ -86,4 +86,5 @@ As an example we can do this :
 * echo "file *i2s* +p" > /sys/kernel/debug/dynamic_debug/control
 * echo "file *midi* +p" > /sys/kernel/debug/dynamic_debug/control
  
+Then do dmesg, and you'll have more info than usual 
 
