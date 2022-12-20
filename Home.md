@@ -95,10 +95,12 @@ Then do dmesg, and you'll have more info than usual
 * To rebind it ( echo ff890000.i2s > bind ) : Audio interface enable 
 when rebinding audio interface you have to rebind codec. 
 
+> when codec is not binded it appears : card 1: ADA2 [ADA2], device 0: ADA2 PCM inmusic,ada2-audio-codec-0 [] 
 
 > to rebind codec goto : /sys/bus/platform/drivers/jp07-codec
 * sameway do ( echo sound-codec > unbind // echo sound-codec > bind ) 
 
+> when codec is binded it appears as : card 1: ADA2 [ADA2], device 0: ADA2 PCM inmusic,ada2-audio-codec-0 [ADA2 PCM inmusic,ada2-audio-codec-0]
 
 
 
