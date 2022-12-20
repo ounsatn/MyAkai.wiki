@@ -88,3 +88,16 @@ As an example we can do this :
  
 Then do dmesg, and you'll have more info than usual 
 
+# Akai Drivers 
+
+* I2S 
+** /sys/bus/platform/drivers/rockchip-i2s 
+Unbind it and you lose your audio interface 
+
+root@force:/sys/bus/platform/drivers/rockchip-i2s# 
+aplay -l
+**** List of PLAYBACK Hardware Devices ****
+
+
+
+
